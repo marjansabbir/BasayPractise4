@@ -1,8 +1,8 @@
 #include<iostream>
 using namespace std ;
 
-int main (){
-
+int main (){//bashai jane?
+    
 
     int n ;
     cin >>n;
